@@ -1,0 +1,6 @@
+[dashboard]
+title = "TermDash"
+
+[modules.core.time]
+enabled = true
+
